@@ -3,12 +3,16 @@
     {
       "name": "test",
       "link": "https://n0a.radiojar.com/4wqre23fytzuv?rj-ttl=5&rj-tok=AAABmli0j7AArCRFHySmhqPqRw",
-      "image": "https://cdn.onlineradiobox.com/img/l/2/20862.v14.png"
+      "image": "https://cdn.onlineradiobox.com/img/l/2/20862.v14.png",
+      "category": "QURAN",
+      "language": "ar"
     },
     {
       "name": "test2",
       "link": "https://asmaki.ma:8000/radio.mp3",
-      "image": "https://cdn.onlineradiobox.com/img/l/6/74996.v7.png"
+      "image": "https://cdn.onlineradiobox.com/img/l/6/74996.v7.png",
+      "category": "QURAN",
+      "language": "ar"
     },
     {
       "name": "Main Quran Radio",
