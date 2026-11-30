@@ -2,321 +2,319 @@
   "stations": [
     {
       "name": "test",
-      "link" : "https://n0a.radiojar.com/4wqre23fytzuv?rj-ttl=5&rj-tok=AAABmli0j7AArCRFHySmhqPqRw",
-      "image" :"https://cdn.onlineradiobox.com/img/l/2/20862.v14.png"
+      "link": "https://n0a.radiojar.com/4wqre23fytzuv?rj-ttl=5&rj-tok=AAABmli0j7AArCRFHySmhqPqRw",
+      "image": "https://cdn.onlineradiobox.com/img/l/2/20862.v14.png"
     },
-    
     {
       "name": "test2",
-      "link" : "https://asmaki.ma:8000/radio.mp3",
-      "image" :"https://cdn.onlineradiobox.com/img/l/6/74996.v7.png"
+      "link": "https://asmaki.ma:8000/radio.mp3",
+      "image": "https://cdn.onlineradiobox.com/img/l/6/74996.v7.png"
     },
-    
     {
       "name": "Main Quran Radio",
       "link": "https://backup.qurango.net/radio/mix",
-      "image": null,
+      "image": "assets/images/stations/main_quran_radio.jpg",
       "category": "QURAN",
       "language": "ar"
     },
     {
       "name": "Mishary Rashid Alafasy",
       "link": "https://backup.qurango.net/radio/mishary_alafasi",
-      "image": null,
+      "image": "assets/images/stations/mishary_rashid_alafasy.jpg",
       "category": "QURAN",
       "language": "ar"
     },
     {
       "name": "Abdul Rahman Al-Sudais",
       "link": "https://backup.qurango.net/radio/abdulrahman_alsudaes",
-      "image": null,
+      "image": "assets/images/stations/abdul_rahman_al_sudais.jpg",
       "category": "QURAN",
       "language": "ar"
     },
     {
       "name": "Maher Al-Muaiqly",
       "link": "https://backup.qurango.net/radio/maher",
-      "image": null,
+      "image": "assets/images/stations/maher_al_muaiqly.png",
       "category": "QURAN",
       "language": "ar"
     },
     {
       "name": "Saad Al-Ghamdi",
       "link": "https://backup.qurango.net/radio/saad_alghamdi",
-      "image": null,
+      "image": "assets/images/stations/saad_al_ghamdi.jpg",
       "category": "QURAN",
       "language": "ar"
     },
     {
       "name": "Yasser Al-Dosari",
       "link": "https://backup.qurango.net/radio/yasser_aldosari",
-      "image": null,
+      "image": "assets/images/stations/yasser_al_dosari.jpg",
       "category": "QURAN",
       "language": "ar"
     },
     {
       "name": "Nasser Al-Qatami",
       "link": "https://backup.qurango.net/radio/nasser_alqatami",
-      "image": null,
+      "image": "assets/images/stations/nasser_al_qatami.jpg",
       "category": "QURAN",
       "language": "ar"
     },
     {
       "name": "Abdul Basit Abdul Samad",
       "link": "https://backup.qurango.net/radio/abdulbasit_abdulsamad",
-      "image": null,
+      "image": "assets/images/stations/abdul_basit_abdul_samad.jpg",
       "category": "QURAN",
       "language": "ar"
     },
     {
       "name": " Mahmoud Khalil Al-Hussary",
       "link": "https://backup.qurango.net/radio/mahmoud_khalil_alhussary",
-      "image": null,
+      "image": "assets/images/stations/mahmoud_khalil_al_hussary.jpg",
       "category": "QURAN",
       "language": "ar"
     },
     {
       "name": "Mohamed Siddiq Al-Minshawi",
       "link": "https://backup.qurango.net/radio/mohammed_siddiq_alminshawi",
-      "image": null,
+      "image": "assets/images/stations/mohamed_siddiq_al_minshawi.jpg",
       "category": "QURAN",
       "language": "ar"
     },
     {
       "name": "Saud Al-Shuraim",
       "link": "https://backup.qurango.net/radio/saud_alshuraim",
-      "image": null,
+      "image": "assets/images/stations/saud_al_shuraim.jpg",
       "category": "QURAN",
       "language": "ar"
     },
     {
       "name": "Fares Abbad",
       "link": "https://backup.qurango.net/radio/fares_abbad",
-      "image": null,
+      "image": "assets/images/stations/fares_abbad.jpg",
       "category": "QURAN",
       "language": "ar"
     },
     {
       "name": "Tafsir Al-Quran",
       "link": "https://backup.qurango.net/radio/tafseer",
-      "image": null,
+      "image": "assets/images/stations/tafsir_al_quran.jpg",
       "category": "SONA",
       "language": "ar"
     },
     {
       "name": "Sahih Al-Bukhari Radio",
       "link": "https://backup.qurango.net/radio/sahih_albukhari",
-      "image": null,
+      "image": "assets/images/stations/sahih_al_bukhari_radio.jpg",
       "category": "HADITH",
       "language": "ar"
     },
     {
       "name": "Prophetic Biography (Al-Seerah Al-Nabawiyah)",
       "link": "https://backup.qurango.net/radio/fi_zilal_alsiyra",
-      "image": null,
+      "image": "assets/images/stations/prophetic_biography_al_seerah_al_nabawiyah.jpg",
       "category": "SONA",
       "language": "ar"
     },
     {
       "name": "Adhkar & Supplications Radio",
       "link": "https://backup.qurango.net/radio/athkar",
-      "image": null,
+      "image": "assets/images/stations/adhkar_supplications_radio.jpg",
       "category": "GENERAL",
       "language": "ar"
     },
     {
       "name": "Ruqyah Shariah Radio",
       "link": "https://backup.qurango.net/radio/roqiah",
-      "image": null,
+      "image": "assets/images/stations/ruqyah_shariah_radio.jpg",
       "category": "GENERAL",
       "language": "ar"
     },
     {
       "name": "Quran Translation in English",
       "link": "https://backup.qurango.net/radio/translation_quran_english_1",
-      "image": null,
+      "image": "assets/images/stations/quran_translation_in_english.jpg",
       "category": "QURAN",
       "language": "en"
     },
     {
       "name": "Quran Translation in French",
       "link": "https://backup.qurango.net/radio/translation_quran_french",
-      "image": null,
+      "image": "assets/images/stations/quran_translation_in_french.jpg",
       "category": "QURAN",
       "language": "fr"
     },
     {
       "name": "Quran Translation in Urdu",
       "link": "https://backup.qurango.net/radio/translation_quran_urdu",
-      "image": null,
+      "image": "assets/images/stations/quran_translation_in_urdu.jpg",
       "category": "QURAN",
       "language": "ur"
     },
     {
       "name": "Quran Translation in Turkish",
       "link": "https://backup.qurango.net/radio/translation_quran_turkish",
-      "image": null,
+      "image": "assets/images/stations/quran_translation_in_turkish.jpg",
       "category": "QURAN",
       "language": "tr"
     },
     {
       "name": "Quran Translation in Indonesian",
       "link": "https://backup.qurango.net/radio/translation_quran_indonesian",
-      "image": null,
+      "image": "assets/images/stations/quran_translation_in_indonesian.jpg",
       "category": "QURAN",
       "language": "id"
     },
     {
       "name": "Quran Translation in Bengali",
       "link": "https://backup.qurango.net/radio/translation_quran_bengali",
-      "image": null,
+      "image": "assets/images/stations/quran_translation_in_bengali.jpg",
       "category": "QURAN",
       "language": "bn"
     },
     {
       "name": "Quran Translation in Spanish",
       "link": "https://backup.qurango.net/radio/translation_quran_spanish",
-      "image": null,
+      "image": "assets/images/stations/quran_translation_in_spanish.jpg",
       "category": "QURAN",
       "language": "es"
     },
     {
       "name": "Quran Translation in German",
       "link": "https://backup.qurango.net/radio/translation_quran_german",
-      "image": null,
+      "image": "assets/images/stations/quran_translation_in_german.jpg",
       "category": "QURAN",
       "language": "de"
     },
     {
       "name": "Quran Translation in Russian",
       "link": "https://backup.qurango.net/radio/translation_quran_russian",
-      "image": null,
+      "image": "assets/images/stations/quran_translation_in_russian.jpg",
       "category": "QURAN",
       "language": "ru"
     },
     {
       "name": "Quran Translation in Bosnian",
       "link": "https://backup.qurango.net/radio/translation_quran_bosnian",
-      "image": null,
+      "image": "assets/images/stations/quran_translation_in_bosnian.jpg",
       "category": "QURAN",
       "language": "bs"
     },
     {
       "name": "Quran Translation in Malay",
       "link": "https://backup.qurango.net/radio/translation_quran_malay",
-      "image": null,
+      "image": "assets/images/stations/quran_translation_in_malay.jpg",
       "category": "QURAN",
       "language": "ms"
     },
     {
       "name": "Quran Translation in Portuguese",
       "link": "https://backup.qurango.net/radio/translation_quran_portuguese",
-      "image": null,
+      "image": "assets/images/stations/quran_translation_in_portuguese.jpg",
       "category": "QURAN",
       "language": "pt"
     },
     {
       "name": "Quran Translation in Albanian",
       "link": "https://backup.qurango.net/radio/translation_quran_albanian",
-      "image": null,
+      "image": "assets/images/stations/quran_translation_in_albanian.jpg",
       "category": "QURAN",
       "language": "sq"
     },
     {
       "name": "Quran Translation in Somali",
       "link": "https://backup.qurango.net/radio/translation_quran_somali",
-      "image": null,
+      "image": "assets/images/stations/quran_translation_in_somali.jpg",
       "category": "QURAN",
       "language": "so"
     },
     {
       "name": "Quran Translation in Swahili",
       "link": "https://backup.qurango.net/radio/translation_quran_swahili",
-      "image": null,
+      "image": "assets/images/stations/quran_translation_in_swahili.jpg",
       "category": "QURAN",
       "language": "sw"
     },
     {
       "name": " Quran Translation in Persian",
       "link": "https://backup.qurango.net/radio/translation_quran_persian",
-      "image": null,
+      "image": "assets/images/stations/quran_translation_in_persian.jpg",
       "category": "QURAN",
       "language": "fa"
     },
     {
       "name": "Quran Translation in Kurdish",
       "link": "https://backup.qurango.net/radio/translation_quran_kurdish",
-      "image": null,
+      "image": "assets/images/stations/quran_translation_in_kurdish.jpg",
       "category": "QURAN",
       "language": "ku"
     },
     {
       "name": "Quran Translation in Tamil",
       "link": "https://backup.qurango.net/radio/translation_quran_tamil",
-      "image": null,
+      "image": "assets/images/stations/quran_translation_in_tamil.jpg",
       "category": "QURAN",
       "language": "ta"
     },
     {
       "name": "Quran Translation in Telugu",
       "link": "https://backup.qurango.net/radio/translation_quran_telugu",
-      "image": null,
+      "image": "assets/images/stations/quran_translation_in_telugu.jpg",
       "category": "QURAN",
       "language": "te"
     },
     {
       "name": "Quran Translation in Malayalam",
       "link": "https://backup.qurango.net/radio/translation_quran_malayalam",
-      "image": null,
+      "image": "assets/images/stations/quran_translation_in_malayalam.jpg",
       "category": "QURAN",
       "language": "ml"
     },
     {
       "name": "Quran Translation in Uyghur",
       "link": "https://backup.qurango.net/radio/translation_quran_uyghur",
-      "image": null,
+      "image": "assets/images/stations/quran_translation_in_uyghur.jpg",
       "category": "QURAN",
       "language": "ug"
     },
     {
       "name": "Quran Translation in Hausa",
       "link": "https://backup.qurango.net/radio/translation_quran_hausa",
-      "image": null,
+      "image": "assets/images/stations/quran_translation_in_hausa.jpg",
       "category": "QURAN",
       "language": "ha"
     },
     {
       "name": "Quran Translation in Yoruba",
       "link": "https://backup.qurango.net/radio/translation_quran_yoruba",
-      "image": null,
+      "image": "assets/images/stations/quran_translation_in_yoruba.jpg",
       "category": "QURAN",
       "language": "yo"
     },
     {
       "name": "Quran Translation in Tagalog",
       "link": "https://backup.qurango.net/radio/translation_quran_tagalog",
-      "image": null,
+      "image": "assets/images/stations/quran_translation_in_tagalog.jpg",
       "category": "QURAN",
       "language": "tl"
     },
     {
       "name": "Quran Translation in Chinese",
       "link": "https://backup.qurango.net/radio/translation_quran_chinese",
-      "image": null,
+      "image": "assets/images/stations/quran_translation_in_chinese.jpg",
       "category": "QURAN",
       "language": "zh"
     },
     {
       "name": "Quran Translation in Korean",
       "link": "https://backup.qurango.net/radio/translation_quran_korean",
-      "image": null,
+      "image": "assets/images/stations/quran_translation_in_korean.jpg",
       "category": "QURAN",
       "language": "ko"
     },
     {
       "name": "Quran Translation in Japanese",
       "link": "https://backup.qurango.net/radio/translation_quran_japanese",
-      "image": null,
+      "image": "assets/images/stations/quran_translation_in_japanese.jpg",
       "category": "QURAN",
       "language": "ja"
     },
@@ -337,210 +335,210 @@
     {
       "name": "IRIB Radio Quran",
       "link": "https://stream.radiojar.com/cp13r2cpn3quv",
-      "image": null,
+      "image": "assets/images/stations/irib_radio_quran.jpg",
       "category": "GENERAL",
       "language": "fa"
     },
     {
       "name": "Umm Al Quwain Quran FM 84.6",
       "link": "http://ca.rcast.net:8058/;stream.mp3",
-      "image": null,
+      "image": "assets/images/stations/umm_al_quwain_quran_fm_84_6.jpg",
       "category": "QURAN",
       "language": "ar"
     },
     {
       "name": "Diyanet Kur'an Radyo",
       "link": "https://content.nocvp.com/asset/7LzphJom/playlist.m3u8",
-      "image": null,
+      "image": "assets/images/stations/diyanet_kur_an_radyo.jpg",
       "category": "QURAN",
       "language": "tr"
     },
     {
       "name": "Radio Rodja 756 AM",
       "link": "https://radioislamindonesia.com/rodja.mp3?_=2",
-      "image": null,
+      "image": "assets/images/stations/radio_rodja_756_am.jpg",
       "category": "GENERAL",
       "language": "id"
     },
     {
       "name": "MP3Quran Main Radio (الإذاعة العامة)",
       "link": "https://qurango.net/radio/mix",
-      "image": null,
+      "image": "assets/images/stations/mp3quran_main_radio.jpg",
       "category": "QURAN",
       "language": "ar"
     },
     {
       "name": "Surah Al-Baqarah - Many Reciters",
       "link": "https://qurango.net/radio/albaqarah",
-      "image": null,
+      "image": "assets/images/stations/surah_al_baqarah_many_reciters.jpg",
       "category": "QURAN",
       "language": "ar"
     },
     {
       "name": "MP3Quran Tarateel",
       "link": "https://qurango.net/radio/tarateel",
-      "image": null,
+      "image": "assets/images/stations/mp3quran_tarateel.jpg",
       "category": "QURAN",
       "language": "ar"
     },
     {
       "name": "Sheikh Mahmoud Khalil Al-Husari (Warsh)",
       "link": "https://qurango.net/radio/mahmoud_khalil_alhussary_warsh",
-      "image": null,
+      "image": "assets/images/stations/sheikh_mahmoud_khalil_al_husari_warsh.jpg",
       "category": "QURAN",
       "language": "ar"
     },
     {
       "name": "Sheikh Ahmed Amer",
       "link": "https://qurango.net/radio/ahmed_amer",
-      "image": null,
+      "image": "assets/images/stations/sheikh_ahmed_amer.png",
       "category": "QURAN",
       "language": "ar"
     },
     {
       "name": "Sheikh Muhammad Siddiq Al-Minshawi",
       "link": "https://qurango.net/radio/mohammed_siddiq_alminshawi",
-      "image": null,
+      "image": "assets/images/stations/sheikh_muhammad_siddiq_al_minshawi.jpg",
       "category": "QURAN",
       "language": "ar"
     },
     {
       "name": "Sheikh Alzain Mohammad Ahmad",
       "link": "https://qurango.net/radio/alzain_mohammad_ahmad",
-      "image": null,
+      "image": "assets/images/stations/sheikh_alzain_mohammad_ahmad.jpg",
       "category": "QURAN",
       "language": "ar"
     },
     {
       "name": "Sheikh Ahmad Khader Al-Tarabulsi",
       "link": "https://qurango.net/radio/ahmad_khader_altarabulsi",
-      "image": null,
+      "image": "assets/images/stations/sheikh_ahmad_khader_al_tarabulsi.png",
       "category": "QURAN",
       "language": "ar"
     },
     {
       "name": "Sheikh Mishary Rashid Alafasy",
       "link": "https://qurango.net/radio/mishary_alafasi",
-      "image": null,
+      "image": "assets/images/stations/sheikh_mishary_rashid_alafasy.jpg",
       "category": "QURAN",
       "language": "ar"
     },
     {
       "name": "Sheikh Mahmoud Ali Al-Banna",
       "link": "https://qurango.net/radio/mahmoud_ali__albanna",
-      "image": null,
+      "image": "assets/images/stations/sheikh_mahmoud_ali_al_banna.jpg",
       "category": "QURAN",
       "language": "ar"
     },
     {
       "name": "Sheikh Akram Al-Alaqmi",
       "link": "https://qurango.net/radio/akram_alalaqmi",
-      "image": null,
+      "image": "assets/images/stations/sheikh_akram_al_alaqmi.jpg",
       "category": "QURAN",
       "language": "ar"
     },
     {
       "name": "Al-Qaria Yassen",
       "link": "https://qurango.net/radio/alqaria_yassen",
-      "image": null,
+      "image": "assets/images/stations/al_qaria_yassen.jpg",
       "category": "QURAN",
       "language": "ar"
     },
     {
       "name": "MP3Quran Tafseer Radio",
       "link": "https://qurango.net/radio/tafseer",
-      "image": null,
+      "image": "assets/images/stations/mp3quran_tafseer_radio.jpg",
       "category": "SONA",
       "language": "ar"
     },
     {
       "name": "Morning Adhkar (أذكار الصباح)",
       "link": "https://qurango.net/radio/athkar_sabah",
-      "image": null,
+      "image": "assets/images/stations/morning_adhkar.jpg",
       "category": "GENERAL",
       "language": "ar"
     },
     {
       "name": "Evening Adhkar (أذكار المساء)",
       "link": "https://qurango.net/radio/athkar_masa",
-      "image": null,
+      "image": "assets/images/stations/evening_adhkar.jpg",
       "category": "GENERAL",
       "language": "ar"
     },
     {
       "name": "Roqyah Al-Shariyyah (الرقية الشرعية)",
       "link": "https://qurango.net/radio/roqiah",
-      "image": null,
+      "image": "assets/images/stations/roqyah_al_shariyyah.jpg",
       "category": "GENERAL",
       "language": "ar"
     },
     {
       "name": "Quran English Translation (Abdulbasit Abdulsamad)",
       "link": "https://qurango.net/radio/translation_quran_english_basit",
-      "image": null,
+      "image": "assets/images/stations/quran_english_translation_abdulbasit_abdulsamad.jpg",
       "category": "QURAN",
       "language": "en"
     },
     {
       "name": "Quran English Translation (Abdullah Basfar)",
       "link": "https://qurango.net/radio/translation_quran_english_bsfr",
-      "image": null,
+      "image": "assets/images/stations/quran_english_translation_abdullah_basfar.jpg",
       "category": "QURAN",
       "language": "en"
     },
     {
       "name": "Quran French Translation",
       "link": "https://qurango.net/radio/translation_quran_french",
-      "image": null,
+      "image": "assets/images/stations/quran_french_translation.jpg",
       "category": "QURAN",
       "language": "fr"
     },
     {
       "name": "Quran Urdu Translation (Abdulbasit Abdulsamad)",
       "link": "https://qurango.net/radio/translation_quran_urdu_basit",
-      "image": null,
+      "image": "assets/images/stations/quran_urdu_translation_abdulbasit_abdulsamad.jpg",
       "category": "QURAN",
       "language": "ur"
     },
     {
       "name": "Quran Urdu Translation (Al-Sudais & Al-Shuraim)",
       "link": "https://qurango.net/radio/translation_quran_urdu_sds_shur",
-      "image": null,
+      "image": "assets/images/stations/quran_urdu_translation_al_sudais_al_shuraim.jpg",
       "category": "QURAN",
       "language": "ur"
     },
     {
       "name": "Quran Urdu Translation (Muhammad Al-Minshawi)",
       "link": "https://qurango.net/radio/translation_quran_urdu_minsh",
-      "image": null,
+      "image": "assets/images/stations/quran_urdu_translation_muhammad_al_minshawi.jpg",
       "category": "QURAN",
       "language": "ur"
     },
     {
       "name": "Quran Bosnian Translation",
       "link": "https://qurango.net/radio/translation_quran_bosnia",
-      "image": null,
+      "image": "assets/images/stations/quran_bosnian_translation.jpg",
       "category": "QURAN",
       "language": "bs"
     },
     {
       "name": "Quran Albanian Translation",
       "link": "https://qurango.net/radio/translation_quran_albanian",
-      "image": null,
+      "image": "assets/images/stations/quran_albanian_translation.jpg",
       "category": "QURAN",
       "language": "sq"
     },
     {
       "name": "Quran Kurdish Translation",
       "link": "https://qurango.net/radio/translation_quran_kurdish",
-      "image": null,
+      "image": "assets/images/stations/quran_kurdish_translation.jpg",
       "category": "QURAN",
       "language": "ku"
     },
     {
       "name": "Quran Greek Translation",
       "link": "https://qurango.net/radio/translation_quran_greek",
-      "image": null,
+      "image": "assets/images/stations/quran_greek_translation.jpg",
       "category": "QURAN",
       "language": "el"
     }
