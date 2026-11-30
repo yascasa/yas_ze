@@ -16,6 +16,332 @@
       "name": "test3",
       "link" : "https://live.medi1.com/Soufi",
       "image" :"https://cdn.onlineradiobox.com/img/l/7/20847.v5.png"
+    },
+    {
+  "stations": [
+    {
+      "name": "Idhaat Al-Quran Al-Kareem - Cairo",
+      "link": "https://stream.radiojar.com/8s5u5tpdtwzuv",
+      "image": null,
+      "category": "QURAN",
+      "language": "ar"
+    },
+    {
+      "name": "MP3Quran - Main Quran Radio",
+      "link": "https://backup.qurango.net/radio/mix",
+      "image": null,
+      "category": "QURAN",
+      "language": "ar"
+    },
+    {
+      "name": "MP3Quran - Mishary Rashid Alafasy",
+      "link": "https://backup.qurango.net/radio/mishary_alafasi",
+      "image": null,
+      "category": "QURAN",
+      "language": "ar"
+    },
+    {
+      "name": "MP3Quran - Abdul Rahman Al-Sudais",
+      "link": "https://backup.qurango.net/radio/abdulrahman_alsudaes",
+      "image": null,
+      "category": "QURAN",
+      "language": "ar"
+    },
+    {
+      "name": "MP3Quran - Maher Al-Muaiqly",
+      "link": "https://backup.qurango.net/radio/maher",
+      "image": null,
+      "category": "QURAN",
+      "language": "ar"
+    },
+    {
+      "name": "MP3Quran - Saad Al-Ghamdi",
+      "link": "https://backup.qurango.net/radio/saad_alghamdi",
+      "image": null,
+      "category": "QURAN",
+      "language": "ar"
+    },
+    {
+      "name": "MP3Quran - Yasser Al-Dosari",
+      "link": "https://backup.qurango.net/radio/yasser_aldosari",
+      "image": null,
+      "category": "QURAN",
+      "language": "ar"
+    },
+    {
+      "name": "MP3Quran - Nasser Al-Qatami",
+      "link": "https://backup.qurango.net/radio/nasser_alqatami",
+      "image": null,
+      "category": "QURAN",
+      "language": "ar"
+    },
+    {
+      "name": "MP3Quran - Abdul Basit Abdul Samad",
+      "link": "https://backup.qurango.net/radio/abdulbasit_abdulsamad",
+      "image": null,
+      "category": "QURAN",
+      "language": "ar"
+    },
+    {
+      "name": "MP3Quran - Mahmoud Khalil Al-Hussary",
+      "link": "https://backup.qurango.net/radio/mahmoud_khalil_alhussary",
+      "image": null,
+      "category": "QURAN",
+      "language": "ar"
+    },
+    {
+      "name": "MP3Quran - Mohamed Siddiq Al-Minshawi",
+      "link": "https://backup.qurango.net/radio/mohammed_siddiq_alminshawi",
+      "image": null,
+      "category": "QURAN",
+      "language": "ar"
+    },
+    {
+      "name": "MP3Quran - Saud Al-Shuraim",
+      "link": "https://backup.qurango.net/radio/saud_alshuraim",
+      "image": null,
+      "category": "QURAN",
+      "language": "ar"
+    },
+    {
+      "name": "MP3Quran - Fares Abbad",
+      "link": "https://backup.qurango.net/radio/fares_abbad",
+      "image": null,
+      "category": "QURAN",
+      "language": "ar"
+    },
+    {
+      "name": "MP3Quran - Tafsir Al-Quran",
+      "link": "https://backup.qurango.net/radio/tafseer",
+      "image": null,
+      "category": "SONA",
+      "language": "ar"
+    },
+    {
+      "name": "MP3Quran - Sahih Al-Bukhari Radio",
+      "link": "https://backup.qurango.net/radio/sahih_albukhari",
+      "image": null,
+      "category": "HADITH",
+      "language": "ar"
+    },
+    {
+      "name": "MP3Quran - Prophetic Biography (Al-Seerah Al-Nabawiyah)",
+      "link": "https://backup.qurango.net/radio/fi_zilal_alsiyra",
+      "image": null,
+      "category": "SONA",
+      "language": "ar"
+    },
+    {
+      "name": "MP3Quran - Adhkar & Supplications Radio",
+      "link": "https://backup.qurango.net/radio/athkar",
+      "image": null,
+      "category": "GENERAL",
+      "language": "ar"
+    },
+    {
+      "name": "MP3Quran - Ruqyah Shariah Radio",
+      "link": "https://backup.qurango.net/radio/roqiah",
+      "image": null,
+      "category": "GENERAL",
+      "language": "ar"
+    },
+    {
+      "name": "MP3Quran - Quran Translation in English",
+      "link": "https://backup.qurango.net/radio/translation_quran_english_1",
+      "image": null,
+      "category": "QURAN",
+      "language": "en"
+    },
+    {
+      "name": "MP3Quran - Quran Translation in French",
+      "link": "https://backup.qurango.net/radio/translation_quran_french",
+      "image": null,
+      "category": "QURAN",
+      "language": "fr"
+    },
+    {
+      "name": "MP3Quran - Quran Translation in Urdu",
+      "link": "https://backup.qurango.net/radio/translation_quran_urdu",
+      "image": null,
+      "category": "QURAN",
+      "language": "ur"
+    },
+    {
+      "name": "MP3Quran - Quran Translation in Turkish",
+      "link": "https://backup.qurango.net/radio/translation_quran_turkish",
+      "image": null,
+      "category": "QURAN",
+      "language": "tr"
+    },
+    {
+      "name": "MP3Quran - Quran Translation in Indonesian",
+      "link": "https://backup.qurango.net/radio/translation_quran_indonesian",
+      "image": null,
+      "category": "QURAN",
+      "language": "id"
+    },
+    {
+      "name": "MP3Quran - Quran Translation in Bengali",
+      "link": "https://backup.qurango.net/radio/translation_quran_bengali",
+      "image": null,
+      "category": "QURAN",
+      "language": "bn"
+    },
+    {
+      "name": "MP3Quran - Quran Translation in Spanish",
+      "link": "https://backup.qurango.net/radio/translation_quran_spanish",
+      "image": null,
+      "category": "QURAN",
+      "language": "es"
+    },
+    {
+      "name": "MP3Quran - Quran Translation in German",
+      "link": "https://backup.qurango.net/radio/translation_quran_german",
+      "image": null,
+      "category": "QURAN",
+      "language": "de"
+    },
+    {
+      "name": "MP3Quran - Quran Translation in Russian",
+      "link": "https://backup.qurango.net/radio/translation_quran_russian",
+      "image": null,
+      "category": "QURAN",
+      "language": "ru"
+    },
+    {
+      "name": "MP3Quran - Quran Translation in Bosnian",
+      "link": "https://backup.qurango.net/radio/translation_quran_bosnian",
+      "image": null,
+      "category": "QURAN",
+      "language": "bs"
+    },
+    {
+      "name": "MP3Quran - Quran Translation in Malay",
+      "link": "https://backup.qurango.net/radio/translation_quran_malay",
+      "image": null,
+      "category": "QURAN",
+      "language": "ms"
+    },
+    {
+      "name": "MP3Quran - Quran Translation in Portuguese",
+      "link": "https://backup.qurango.net/radio/translation_quran_portuguese",
+      "image": null,
+      "category": "QURAN",
+      "language": "pt"
+    },
+    {
+      "name": "MP3Quran - Quran Translation in Albanian",
+      "link": "https://backup.qurango.net/radio/translation_quran_albanian",
+      "image": null,
+      "category": "QURAN",
+      "language": "sq"
+    },
+    {
+      "name": "MP3Quran - Quran Translation in Somali",
+      "link": "https://backup.qurango.net/radio/translation_quran_somali",
+      "image": null,
+      "category": "QURAN",
+      "language": "so"
+    },
+    {
+      "name": "MP3Quran - Quran Translation in Swahili",
+      "link": "https://backup.qurango.net/radio/translation_quran_swahili",
+      "image": null,
+      "category": "QURAN",
+      "language": "sw"
+    },
+    {
+      "name": "MP3Quran - Quran Translation in Persian",
+      "link": "https://backup.qurango.net/radio/translation_quran_persian",
+      "image": null,
+      "category": "QURAN",
+      "language": "fa"
+    },
+    {
+      "name": "MP3Quran - Quran Translation in Kurdish",
+      "link": "https://backup.qurango.net/radio/translation_quran_kurdish",
+      "image": null,
+      "category": "QURAN",
+      "language": "ku"
+    },
+    {
+      "name": "MP3Quran - Quran Translation in Tamil",
+      "link": "https://backup.qurango.net/radio/translation_quran_tamil",
+      "image": null,
+      "category": "QURAN",
+      "language": "ta"
+    },
+    {
+      "name": "MP3Quran - Quran Translation in Telugu",
+      "link": "https://backup.qurango.net/radio/translation_quran_telugu",
+      "image": null,
+      "category": "QURAN",
+      "language": "te"
+    },
+    {
+      "name": "MP3Quran - Quran Translation in Malayalam",
+      "link": "https://backup.qurango.net/radio/translation_quran_malayalam",
+      "image": null,
+      "category": "QURAN",
+      "language": "ml"
+    },
+    {
+      "name": "MP3Quran - Quran Translation in Uyghur",
+      "link": "https://backup.qurango.net/radio/translation_quran_uyghur",
+      "image": null,
+      "category": "QURAN",
+      "language": "ug"
+    },
+    {
+      "name": "MP3Quran - Quran Translation in Hausa",
+      "link": "https://backup.qurango.net/radio/translation_quran_hausa",
+      "image": null,
+      "category": "QURAN",
+      "language": "ha"
+    },
+    {
+      "name": "MP3Quran - Quran Translation in Yoruba",
+      "link": "https://backup.qurango.net/radio/translation_quran_yoruba",
+      "image": null,
+      "category": "QURAN",
+      "language": "yo"
+    },
+    {
+      "name": "MP3Quran - Quran Translation in Tagalog",
+      "link": "https://backup.qurango.net/radio/translation_quran_tagalog",
+      "image": null,
+      "category": "QURAN",
+      "language": "tl"
+    },
+    {
+      "name": "MP3Quran - Quran Translation in Chinese",
+      "link": "https://backup.qurango.net/radio/translation_quran_chinese",
+      "image": null,
+      "category": "QURAN",
+      "language": "zh"
+    },
+    {
+      "name": "MP3Quran - Quran Translation in Korean",
+      "link": "https://backup.qurango.net/radio/translation_quran_korean",
+      "image": null,
+      "category": "QURAN",
+      "language": "ko"
+    },
+    {
+      "name": "MP3Quran - Quran Translation in Japanese",
+      "link": "https://backup.qurango.net/radio/translation_quran_japanese",
+      "image": null,
+      "category": "QURAN",
+      "language": "ja"
+    },
+    {
+      "name": "Medi 1 Soufi",
+      "link": "https://live.medi1.com/Soufi",
+      "image": null,
+      "category": "GENERAL",
+      "language": "ar"
     }
+  ]
+}
   ]
 }
